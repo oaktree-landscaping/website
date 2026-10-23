@@ -19,13 +19,13 @@ The build verifies the committed optimized images, then Eleventy writes the site
 
 ## Deployment
 
-GitHub Actions publishes the site to [dan-drew.github.io/oaktree-landscaping](https://dan-drew.github.io/oaktree-landscaping/) from the `_site/` build output.
+GitHub Actions publishes the site to [oaktree-landscaping.github.io/website](https://oaktree-landscaping.github.io/website/) from the `_site/` build output.
 
 - Pull requests targeting `main` run a production build without deploying.
 - Pushes to `main` build and deploy automatically.
 - Manual runs from `main` are available through the **Build and deploy** workflow.
 
-The Pages build sets `SITE_URL=https://dan-drew.github.io/oaktree-landscaping` and `PATH_PREFIX=/oaktree-landscaping/` so canonical metadata, internal links, and assets use the repository project path. Repository Pages settings must use **GitHub Actions** as the deployment source.
+The Pages build sets `SITE_URL=https://oaktree-landscaping.github.io/website` and `PATH_PREFIX=/website/` so canonical metadata, internal links, and assets use the repository project path. Repository Pages settings must use **GitHub Actions** as the deployment source.
 
 ## Content and assets
 

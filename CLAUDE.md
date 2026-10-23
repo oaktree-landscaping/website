@@ -41,9 +41,9 @@
 
 ## GitHub Pages deployment
 
-- GitHub Pages publishes at `https://dan-drew.github.io/oaktree-landscaping/`.
+- GitHub Pages publishes at `https://oaktree-landscaping.github.io/website/`.
 - `.github/workflows/build-deploy.yaml` builds pull requests targeting `main` without publishing. Pushes to `main` and manual runs on `main` build and deploy through the `github-pages` environment.
-- Pages builds set `SITE_URL=https://dan-drew.github.io/oaktree-landscaping` and `PATH_PREFIX=/oaktree-landscaping/`. Local development defaults to `/`.
+- Pages builds set `SITE_URL=https://oaktree-landscaping.github.io/website` and `PATH_PREFIX=/website/`. Local development defaults to `/`.
 - Eleventy’s HTML base plugin rewrites root-relative links and assets for the Pages project path. When adding URLs, verify both a normal local build and a Pages-mode build.
 - GitHub repository Pages settings must use GitHub Actions as the deployment source.
 - There is no `CNAME` because the current target is the GitHub project URL. A future custom-domain migration must update Pages/DNS settings, the workflow URL and prefix, canonical metadata, sitemap, robots file, and this document together.
