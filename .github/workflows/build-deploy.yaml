@@ -38,9 +38,6 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build site
-        env:
-          PATH_PREFIX: /website/
-          SITE_URL: https://oaktree-landscaping.github.io/website
         run: pnpm build
 
       - name: Upload Pages artifact
